@@ -287996,5 +287996,22 @@
     "pbr": 0.65,
     "forward_pe": null,
     "div_yield": 3.72
+  },
+  {
+    "date": "2026/12/02",
+    "date_raw": "20261202",
+    "time": "11:30",
+    "code": "3672",
+    "company": "オルトプラスHD",
+    "title": "(訂正)「2026年9月期決算短信〔日本基準〕(連結)」の一部訂正について",
+    "rev_chg": null,
+    "op_cur": null,
+    "op_prev": null,
+    "op_diff": null,
+    "detail": "20261202_3672.json",
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590400.pdf",
+    "pbr": 2.24,
+    "forward_pe": null,
+    "div_yield": 0.0
   }
 ]
