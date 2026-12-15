@@ -290461,5 +290461,22 @@
     "pbr": 1.84,
     "forward_pe": 20.0,
     "div_yield": 4.88
+  },
+  {
+    "date": "2026/12/15",
+    "date_raw": "20261215",
+    "time": "13:00",
+    "code": "7604",
+    "company": "梅の花グループ",
+    "title": "2027年4月期 第2四半期(中間期)決算短信〔日本基準〕(連結)",
+    "rev_chg": 1.69,
+    "op_cur": 1.01,
+    "op_prev": -0.9,
+    "op_diff": 1.9,
+    "detail": "20261215_7604.json",
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596853.pdf",
+    "pbr": 3.98,
+    "forward_pe": null,
+    "div_yield": 1.12
   }
 ]
