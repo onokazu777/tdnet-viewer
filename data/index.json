@@ -291617,5 +291617,39 @@
     "pbr": 0.69,
     "forward_pe": null,
     "div_yield": 0.0
+  },
+  {
+    "date": "2026/12/15",
+    "date_raw": "20261215",
+    "time": "19:30",
+    "code": "4847",
+    "company": "IWI",
+    "title": "2027年6月期配当予想の修正(無配)に関するお知らせ",
+    "rev_chg": null,
+    "op_cur": null,
+    "op_prev": null,
+    "op_diff": null,
+    "detail": "20261215_4847.json",
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597301.pdf",
+    "pbr": 4.55,
+    "forward_pe": 24.8,
+    "div_yield": 2.21
+  },
+  {
+    "date": "2026/12/15",
+    "date_raw": "20261215",
+    "time": "18:00",
+    "code": "7050",
+    "company": "G-フロンティアI",
+    "title": "2027年4月期 第2四半期決算短信〔日本基準〕(連結)",
+    "rev_chg": -2.22,
+    "op_cur": 7.16,
+    "op_prev": 7.61,
+    "op_diff": -0.45,
+    "detail": "20261215_7050.json",
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596900.pdf",
+    "pbr": 1.24,
+    "forward_pe": null,
+    "div_yield": 5.4
   }
 ]
