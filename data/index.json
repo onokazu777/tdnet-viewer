@@ -293045,5 +293045,22 @@
     "pbr": 1.1,
     "forward_pe": 6.7,
     "div_yield": 0.0
+  },
+  {
+    "date": "2026/12/22",
+    "date_raw": "20261222",
+    "time": "19:30",
+    "code": "9366",
+    "company": "サンリツ",
+    "title": "2027年3月期の期末配当予想の修正(無配)に関するお知らせ",
+    "rev_chg": null,
+    "op_cur": null,
+    "op_prev": null,
+    "op_diff": null,
+    "detail": "20261222_9366.json",
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597886.pdf",
+    "pbr": 0.54,
+    "forward_pe": null,
+    "div_yield": 3.08
   }
 ]
