@@ -294405,5 +294405,39 @@
     "pbr": 0.67,
     "forward_pe": null,
     "div_yield": 3.17
+  },
+  {
+    "date": "2026/12/29",
+    "date_raw": "20261229",
+    "time": "15:50",
+    "code": "2935",
+    "company": "ピックルスHD",
+    "title": "2027年2月期 第3四半期決算短信〔日本基準〕(連結)",
+    "rev_chg": -1.98,
+    "op_cur": 3.95,
+    "op_prev": 5.73,
+    "op_diff": -1.78,
+    "detail": "20261229_2935.json",
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504773.pdf",
+    "pbr": 0.71,
+    "forward_pe": 13.6,
+    "div_yield": 2.5
+  },
+  {
+    "date": "2026/12/29",
+    "date_raw": "20261229",
+    "time": "09:00",
+    "code": "9778",
+    "company": "昴",
+    "title": "(訂正・数値データ訂正) 「株式分割、株式分割に伴う定款の一部変更、配当予想の修正および株主優待制度の変更に関するお知らせ」の一部訂正について",
+    "rev_chg": null,
+    "op_cur": null,
+    "op_prev": null,
+    "op_diff": null,
+    "detail": "20261229_9778.json",
+    "pdf_url": "https://www.release.tdnet.info/inbs/140120261228504265.pdf",
+    "pbr": 1.02,
+    "forward_pe": null,
+    "div_yield": 2.02
   }
 ]
